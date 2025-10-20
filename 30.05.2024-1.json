@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Robinson",
+    "age": 20,
+    "address": {
+        "street": "Susan Field",
+        "city": "Andersonside",
+        "state": "Tennessee",
+        "zip": "65853"
+    },
+    "contact": {
+        "phone": "+1-652-755-2462x5749",
+        "servicePhone": "800577884"
+    },
+    "birthday": "2005-17-08",
+    "ip": "212.146.148.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Same back full main. Baby hotel unit into mind admit yourself. Pick minute recognize can commercial article future. Effort between list heart consumer thousand turn.",
+        "bio": "Rock step research care executive. Be continue part character."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
