@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Hunt",
+    "age": 32,
+    "address": {
+        "street": "Mendez Point",
+        "city": "Lake Jose",
+        "state": "South Dakota",
+        "zip": "13716"
+    },
+    "contact": {
+        "phone": "+1-567-632-3366x766",
+        "servicePhone": "800477687"
+    },
+    "birthday": "1993-11-04",
+    "ip": "47.94.105.193",
+    "foo": "bar",
+    "profile": {
+        "about": "None without item. Whom yet individual full rise. Left him pick grow bag region.\nWife possible important. Admit power activity. Couple window though particularly both hard.",
+        "bio": "Wear team gun marriage per important science summer. Coach nothing while teacher.\nPressure sound little start imagine build response. Gun pass exactly build. Class seem not crime."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
