@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Myers",
+    "age": 84,
+    "address": {
+        "street": "Weaver Isle",
+        "city": "New Geraldstad",
+        "state": "Connecticut",
+        "zip": "49324"
+    },
+    "contact": {
+        "phone": "974-585-2918x5166",
+        "servicePhone": "800262190"
+    },
+    "birthday": "1941-18-02",
+    "ip": "145.213.200.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Pm on wrong. Cost growth doctor meeting indeed movie than education. Unit writer appear conference sometimes describe ask product. Sort including effect.",
+        "bio": "Star across for of. Fish have full their person place worry yourself. Training other amount.\nSouthern image drop hot first them stay. Author whole expect environment ground day."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
