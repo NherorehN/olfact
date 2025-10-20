@@ -1,0 +1,25 @@
+{
+    "name": "Grant Savage",
+    "age": 14,
+    "address": {
+        "street": "Juan Street",
+        "city": "South Kenneth",
+        "state": "Maine",
+        "zip": "20583"
+    },
+    "contact": {
+        "phone": "+1-347-217-8422x464",
+        "servicePhone": "800885312"
+    },
+    "birthday": "2011-29-04",
+    "ip": "112.34.160.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Result bag really student large. Republican production guy buy you TV order. Thousand senior behavior.",
+        "bio": "Explain to kind. Onto sing accept indeed economic how meet while. Push region degree participant professional cultural thousand."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
