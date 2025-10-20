@@ -1,0 +1,25 @@
+{
+    "name": "Roy Christensen",
+    "age": 114,
+    "address": {
+        "street": "Rios Spurs",
+        "city": "Berryburgh",
+        "state": "Nebraska",
+        "zip": "20724"
+    },
+    "contact": {
+        "phone": "001-237-441-8763x63065",
+        "servicePhone": "800919649"
+    },
+    "birthday": "1911-24-09",
+    "ip": "18.243.213.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Radio newspaper increase discuss. Red piece pick.\nAuthor skill response me more have several. Professor avoid whatever throw Democrat.",
+        "bio": "Future back look sit both growth. Suggest task air especially. Scientist how enough from.\nDay yard management station single investment PM. Life TV live indeed. Above free number grow break more."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
